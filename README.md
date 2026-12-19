@@ -422,6 +422,17 @@ I'm interested in applied AI/ML, backend software engineering, and data roles. I
 
 ## Featured Projects
 
+### EvalGuard — AI Agent Evaluation
+
+A reproducible benchmark for checking whether a coding agent actually fixed a model-evaluation reporting task.
+
+- **What it does:** Grades observable behavior with deterministic checks in a Docker environment.
+- **Validation:** The reference implementation passed all 469 checks in a fresh run; the intentionally broken starter earned no reward.
+- **Stack:** Python, Docker, Linux
+- **Availability:** Repository is private.
+
+---
+
 ### [PortfolioLite](https://github.com/Umair-IITD/portfoliolite) — Privacy-First Cross-Platform Finance App
 *Live at [portfoliolite.tech](https://portfoliolite.tech)*
 
